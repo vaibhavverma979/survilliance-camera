@@ -1,0 +1,117 @@
+# ============================================================
+# Environment variables
+# ============================================================
+.env
+.env.*
+!.env.example
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# ============================================================
+# Large AI Model Files (>50 MB - cannot be pushed to GitHub)
+# ============================================================
+# Entire models directory (contains .onnx files up to 175 MB and the zip 275 MB)
+models/
+
+# Individual large file patterns (safety net)
+*.onnx
+*.onnx.*
+*.zip
+*.tar
+*.tar.gz
+*.tar.bz2
+*.tgz
+*.7z
+*.rar
+*.pt
+*.pth
+*.bin
+*.pkl
+*.h5
+*.hdf5
+*.pb
+*.weights
+*.caffemodel
+*.tflite
+*.mlmodel
+*.ckpt
+
+# ============================================================
+# Docker / Milvus Volumes (contain large WAL and snapshot files)
+# ============================================================
+volumes/
+
+# ============================================================
+# Database
+# ============================================================
+database/criminals/
+database/detections/
+*.db
+*.sqlite
+*.sqlite3
+
+# ============================================================
+# Logs
+# ============================================================
+*.log
+logs/
+*.log.*
+
+# ============================================================
+# Debug / Temp output files
+# ============================================================
+debug_output.txt
+diag_output.txt
+large_files.txt
+debug_input.jpg
+debug_output.jpg
+
+# ============================================================
+# IDE
+# ============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# ============================================================
+# OS
+# ============================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# ============================================================
+# Jupyter Notebooks checkpoints
+# ============================================================
+.ipynb_checkpoints/
+
+# ============================================================
+# Test / Coverage artifacts
+# ============================================================
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+*.cover
